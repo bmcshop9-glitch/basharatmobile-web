@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ur-PK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Basharat Mobile – Mobiles, Accessories & Repair</title>
+<meta name="description" content="Basharat Mobile: naye aur used mobiles, accessories, repair aur Easypaisa/JazzCash service.">
+<style>
+:root{
+  --bg:#f3f6f4;--surface:#ffffff;--ink:#14231c;--muted:#56665e;
+  --brand:#0e6b4f;--brand-ink:#ffffff;--accent:#f2b705;--line:#d6e0da;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1a15;--surface:#172620;--ink:#e8f1ec;--muted:#9bb0a5;--brand:#3fbf92;--brand-ink:#08231a;--accent:#f2b705;--line:#264036;color-scheme:dark}
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-text-size-adjust:100%}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;z-index:10;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:58px}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:-.01em}
+.logo span{color:var(--brand)}
+nav{display:flex;gap:18px;font-size:.95rem}
+nav a{color:var(--muted)}
+nav a:hover{color:var(--brand)}
+@media(max-width:560px){nav{display:none}}
+.hero{padding:44px 0 34px}
+.hero h1{font-size:clamp(2rem,8vw,3.4rem);line-height:1.05;letter-spacing:-.03em;max-width:12em}
+.hero p{margin-top:14px;color:var(--muted);max-width:34em;font-size:1.05rem}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-block;padding:13px 20px;border-radius:10px;font-weight:700;border:2px solid var(--brand)}
+.btn.primary{background:var(--brand);color:var(--brand-ink)}
+.btn.ghost{color:var(--brand)}
+.hours{margin-top:22px;display:inline-flex;gap:8px;align-items:center;padding:8px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:.9rem}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--accent)}
+section{padding:30px 0}
+h2{font-size:1.5rem;letter-spacing:-.02em;margin-bottom:16px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card h3{font-size:1.05rem;margin-bottom:4px}
+.card p{color:var(--muted);font-size:.93rem}
+.ico{font-size:1.6rem;display:block;margin-bottom:8px}
+.price{margin-top:10px;font-weight:700;color:var(--brand);font-size:.95rem}
+.brands{display:flex;flex-wrap:wrap;gap:8px}
+.brands span{padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface);font-weight:600;font-size:.92rem}
+.contact{background:var(--brand);color:var(--brand-ink);border-radius:16px;padding:26px}
+.contact h2{margin-bottom:8px}
+.contact p{margin-bottom:4px}
+.contact .btn{margin-top:14px;background:var(--brand-ink);color:var(--brand);border-color:var(--brand-ink)}
+footer{padding:26px 0 40px;color:var(--muted);font-size:.88rem;text-align:center}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#25d366;color:#08331a;font-weight:700;padding:13px 18px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="index.html">Basharat <span>Mobile</span></a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#products">Mobiles</a>
+      <a href="#brands">Brands</a>
+      <a href="#contact">Rabta</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <h1>Naye aur used mobiles, sahi daam par.</h1>
+    <p>Basharat Mobile par har brand ke smartphones, accessories aur mobile repair ek hi jagah milti hai. Warranty ke saath, saaf baat aur seedha hisaab.</p>
+    <div class="cta">
+      <a class="btn primary" href="tel:+923366266144">Abhi call karein</a>
+      <a class="btn ghost" href="#products">Mobiles dekhein</a>
+    </div>
+    <div class="hours"><span class="dot"></span> Khula: subah 10 se raat 9 baje</div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>Hamari services</h2>
+      <div class="grid">
+        <div class="card"><span class="ico">📱</span><h3>Naye mobiles</h3><p>Sealed box, PTA approved, warranty ke saath.</p></div>
+        <div class="card"><span class="ico">♻️</span><h3>Used mobiles</h3><p>Check kiye hue phones, saaf condition ki details.</p></div>
+        <div class="card"><span class="ico">🔧</span><h3>Mobile repair</h3><p>Screen, battery, charging port aur software masail.</p></div>
+        <div class="card"><span class="ico">🎧</span><h3>Accessories</h3><p>Chargers, cables, covers, glass protectors, earbuds.</p></div>
+        <div class="card"><span class="ico">💸</span><h3>Load aur payments</h3><p>Easypaisa, JazzCash aur mobile load.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <h2>Mobiles</h2>
+      <div class="grid">
+        <div class="card"><h3>Samsung Galaxy</h3><p>A series aur S series, naye aur used.</p><div class="price">Qeemat ke liye call karein</div></div>
+        <div class="card"><h3>iPhone</h3><p>Har model, PTA aur non-PTA.</p><div class="price">Qeemat ke liye call karein</div></div>
+        <div class="card"><h3>Infinix / Tecno</h3><p>Budget mein behtareen battery aur camera.</p><div class="price">Qeemat ke liye call karein</div></div>
+        <div class="card"><h3>Xiaomi / Redmi</h3><p>Zyada features, kam qeemat.</p><div class="price">Qeemat ke liye call karein</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="brands">
+    <div class="wrap">
+      <h2>Brands jo hamare paas milte hain</h2>
+      <div class="brands">
+        <span>Samsung</span><span>Apple</span><span>Infinix</span><span>Tecno</span>
+        <span>Xiaomi</span><span>Oppo</span><span>Vivo</span><span>Realme</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <h2>Rabta karein</h2>
+        <p>Dukan ka pata: [Apna address yahan likhein]</p>
+        <p>Phone / WhatsApp: 0336-6266144</p>
+        <a class="btn" href="tel:+923366266144">Call karein</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Basharat Mobile. Tamam huqooq mehfooz hain.</footer>
+
+<a class="wa" href="https://wa.me/923366266144" aria-label="WhatsApp par message karein">WhatsApp</a>
+</body>
+</html>
